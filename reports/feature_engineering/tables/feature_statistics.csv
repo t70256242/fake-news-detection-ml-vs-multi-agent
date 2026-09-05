@@ -1,0 +1,3 @@
+Representation,Training Documents,Testing Documents,Features,Training Non-Zero Values,Testing Non-Zero Values
+TF-IDF,35918,8980,10000,9823273,2472934
+Bag-of-Words,35918,8980,10000,9823273,2472934

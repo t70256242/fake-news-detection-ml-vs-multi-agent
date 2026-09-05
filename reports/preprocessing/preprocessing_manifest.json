@@ -1,0 +1,53 @@
+{
+    "experiment": "Preprocessing",
+    "version": "1.0",
+    "timestamp": "2026-08-11T17:38:50.972953",
+    "dataset": {
+        "name": "Kaggle Fake News Dataset",
+        "records": 44898,
+        "train_records": 35918,
+        "test_records": 8980
+    },
+    "selected_pipeline": {
+        "name": "Raw Text",
+        "score": 0.7868833734380203,
+        "configuration": {
+            "name": "Raw Text",
+            "lowercase": false,
+            "remove_html": false,
+            "remove_urls": false,
+            "remove_emails": false,
+            "remove_numbers": false,
+            "remove_punctuation": false,
+            "remove_extra_whitespace": false,
+            "remove_stopwords": false,
+            "stemming": false,
+            "lemmatization": false
+        }
+    },
+    "ranking": {
+        "weights": {
+            "vocabulary": 0.25,
+            "lexical_diversity": 0.2,
+            "compression": 0.2,
+            "average_tokens": 0.15,
+            "speed": 0.2
+        }
+    },
+    "environment": {
+        "python": "3.11.9",
+        "pandas": "3.0.3",
+        "numpy": "2.4.6",
+        "spacy": "3.8.14"
+    },
+    "outputs": {
+        "metrics_table": "C:\\Users\\AY\\PycharmProjects\\Single_ML_vs_Multi-Agent_ Fake_ News_Detection_System\\reports\\preprocessing\\tables\\preprocessing_metrics.csv",
+        "ranking_table": "C:\\Users\\AY\\PycharmProjects\\Single_ML_vs_Multi-Agent_ Fake_ News_Detection_System\\reports\\preprocessing\\tables\\preprocessing_ranking.csv",
+        "figures": "C:\\Users\\AY\\PycharmProjects\\Single_ML_vs_Multi-Agent_ Fake_ News_Detection_System\\reports\\preprocessing\\figures",
+        "report": "C:\\Users\\AY\\PycharmProjects\\Single_ML_vs_Multi-Agent_ Fake_ News_Detection_System\\reports\\preprocessing\\preprocessing_report.json"
+    },
+    "provenance": {
+        "framework": "Single vs Multi-Agent Fake News Detection",
+        "author": "MSc Project"
+    }
+}

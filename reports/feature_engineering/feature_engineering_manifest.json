@@ -1,0 +1,43 @@
+{
+    "experiment": "Feature Engineering",
+    "version": "1.0",
+    "timestamp": "2026-08-12T11:52:15.496277",
+    "preprocessing": {
+        "selected_pipeline": "Raw Text",
+        "source_experiment": "03_preprocessing_experiments"
+    },
+    "dataset": {
+        "training_records": 35918,
+        "testing_records": 8980
+    },
+    "representations": {
+        "TF-IDF": {
+            "features": 10000,
+            "training_documents": 35918,
+            "testing_documents": 8980,
+            "training_non_zero": 9823273,
+            "testing_non_zero": 2472934,
+            "vectorizer": "tfidf_vectorizer.pkl",
+            "training_matrix": "X_train_tfidf.npz",
+            "testing_matrix": "X_test_tfidf.npz"
+        },
+        "Bag-of-Words": {
+            "features": 10000,
+            "training_documents": 35918,
+            "testing_documents": 8980,
+            "training_non_zero": 9823273,
+            "testing_non_zero": 2472934,
+            "vectorizer": "bow_vectorizer.pkl",
+            "training_matrix": "X_train_bow.npz",
+            "testing_matrix": "X_test_bow.npz"
+        }
+    },
+    "outputs": {
+        "statistics": "tables/feature_statistics.csv",
+        "features_directory": "features/"
+    },
+    "provenance": {
+        "framework": "Single vs Multi-Agent Fake News Detection",
+        "author": "MSc Project"
+    }
+}

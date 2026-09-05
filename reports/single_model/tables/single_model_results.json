@@ -1,0 +1,82 @@
+[
+    {
+        "Representation":"TF-IDF",
+        "Model":"Random Forest",
+        "Accuracy":0.9978841871,
+        "Precision":0.9978842335,
+        "Recall":0.9978841871,
+        "F1 Score":0.9978841979,
+        "Training Time":65.9003891,
+        "Prediction Time":2.155059
+    },
+    {
+        "Representation":"Bag-of-Words",
+        "Model":"Random Forest",
+        "Accuracy":0.9977728285,
+        "Precision":0.9977729731,
+        "Recall":0.9977728285,
+        "F1 Score":0.9977728512,
+        "Training Time":53.0186108,
+        "Prediction Time":1.2784978
+    },
+    {
+        "Representation":"Bag-of-Words",
+        "Model":"Linear SVM",
+        "Accuracy":0.9972160356,
+        "Precision":0.9972160318,
+        "Recall":0.9972160356,
+        "F1 Score":0.9972160213,
+        "Training Time":13.8779885,
+        "Prediction Time":5.0376769
+    },
+    {
+        "Representation":"Bag-of-Words",
+        "Model":"Logistic Regression",
+        "Accuracy":0.9967706013,
+        "Precision":0.99677158,
+        "Recall":0.9967706013,
+        "F1 Score":0.9967704836,
+        "Training Time":15.0345568,
+        "Prediction Time":0.9271742
+    },
+    {
+        "Representation":"TF-IDF",
+        "Model":"Linear SVM",
+        "Accuracy":0.9961024499,
+        "Precision":0.9961025145,
+        "Recall":0.9961024499,
+        "F1 Score":0.9961024698,
+        "Training Time":3.4659882,
+        "Prediction Time":0.0075562
+    },
+    {
+        "Representation":"TF-IDF",
+        "Model":"Logistic Regression",
+        "Accuracy":0.988752784,
+        "Precision":0.9887735936,
+        "Recall":0.988752784,
+        "F1 Score":0.9887542365,
+        "Training Time":134.4559231,
+        "Prediction Time":8.8298594
+    },
+    {
+        "Representation":"Bag-of-Words",
+        "Model":"Naive Bayes",
+        "Accuracy":0.9605790646,
+        "Precision":0.9608381036,
+        "Recall":0.9605790646,
+        "F1 Score":0.9605941258,
+        "Training Time":1.1488841,
+        "Prediction Time":0.0232103
+    },
+    {
+        "Representation":"TF-IDF",
+        "Model":"Naive Bayes",
+        "Accuracy":0.9505567929,
+        "Precision":0.950643598,
+        "Recall":0.9505567929,
+        "F1 Score":0.9505682892,
+        "Training Time":1.2701784,
+        "Prediction Time":0.8331342
+    }
+]
