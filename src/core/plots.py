@@ -10,6 +10,10 @@ import matplotlib.pyplot as plt
 
 from .ranking import RankingEngine
 
+from IPython.display import display
+
+from PIL import Image
+
 
 class PreprocessingPlots:
 
@@ -79,6 +83,15 @@ class PreprocessingPlots:
         plt.close(fig)
 
         print(f"Saved {path}")
+
+        display(Image.open(path))
+
+        # img = Image.open(path)
+        #
+        # plt.figure(figsize=(12, 8))
+        # plt.imshow(img)
+        # plt.axis("off")
+        # plt.show()
 
     # ======================================================
     # Pipeline Score

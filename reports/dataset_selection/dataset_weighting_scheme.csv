@@ -1,0 +1,6 @@
+Criterion,Weight (%),Reason
+Dataset Size,25,Improves model generalisation.
+Class Balance,20,Reduces classification bias.
+Text Richness,25,Provides richer linguistic information.
+Data Quality,15,Minimises preprocessing effort.
+Suitability for NLP & MAS,15,"Supports linguistic, semantic and sentiment agents."

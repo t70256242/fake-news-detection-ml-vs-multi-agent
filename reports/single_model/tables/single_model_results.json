@@ -6,8 +6,8 @@
         "Precision":0.9978842335,
         "Recall":0.9978841871,
         "F1 Score":0.9978841979,
-        "Training Time":65.9003891,
-        "Prediction Time":2.155059
+        "Training Time":57.8165981,
+        "Prediction Time":0.6978721
     },
     {
         "Representation":"Bag-of-Words",
@@ -16,8 +16,8 @@
         "Precision":0.9977729731,
         "Recall":0.9977728285,
         "F1 Score":0.9977728512,
-        "Training Time":53.0186108,
-        "Prediction Time":1.2784978
+        "Training Time":72.7145527,
+        "Prediction Time":0.7250389
     },
     {
         "Representation":"Bag-of-Words",
@@ -26,8 +26,8 @@
         "Precision":0.9972160318,
         "Recall":0.9972160356,
         "F1 Score":0.9972160213,
-        "Training Time":13.8779885,
-        "Prediction Time":5.0376769
+        "Training Time":2.8090159,
+        "Prediction Time":0.0205732
     },
     {
         "Representation":"Bag-of-Words",
@@ -36,8 +36,8 @@
         "Precision":0.99677158,
         "Recall":0.9967706013,
         "F1 Score":0.9967704836,
-        "Training Time":15.0345568,
-        "Prediction Time":0.9271742
+        "Training Time":3.9987671,
+        "Prediction Time":0.0181149
     },
     {
         "Representation":"TF-IDF",
@@ -46,8 +46,8 @@
         "Precision":0.9961025145,
         "Recall":0.9961024499,
         "F1 Score":0.9961024698,
-        "Training Time":3.4659882,
-        "Prediction Time":0.0075562
+        "Training Time":2.3954928,
+        "Prediction Time":0.0088054
     },
     {
         "Representation":"TF-IDF",
@@ -56,8 +56,8 @@
         "Precision":0.9887735936,
         "Recall":0.988752784,
         "F1 Score":0.9887542365,
-        "Training Time":134.4559231,
-        "Prediction Time":8.8298594
+        "Training Time":3.4255674,
+        "Prediction Time":0.0075063
     },
     {
         "Representation":"Bag-of-Words",
@@ -66,8 +66,8 @@
         "Precision":0.9608381036,
         "Recall":0.9605790646,
         "F1 Score":0.9605941258,
-        "Training Time":1.1488841,
-        "Prediction Time":0.0232103
+        "Training Time":0.2913896,
+        "Prediction Time":0.0244712
     },
     {
         "Representation":"TF-IDF",
@@ -76,7 +76,7 @@
         "Precision":0.950643598,
         "Recall":0.9505567929,
         "F1 Score":0.9505682892,
-        "Training Time":1.2701784,
-        "Prediction Time":0.8331342
+        "Training Time":0.3487503,
+        "Prediction Time":0.0480453
     }
 ]

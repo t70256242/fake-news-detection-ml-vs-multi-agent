@@ -1,3 +1,3 @@
-Dataset,Records,Vocabulary,Average,Missing Values,Duplicate Rows,Score
-Kaggle (ISOT Mirror),44898,362593,405.28,0,6251,8
-LIAR,12791,22721,18.04,0,22,7
+Dataset,Records,Fake Articles,Real Articles,Average Words,Missing Values,Duplicate Rows,Text Type,Dataset Size Score,Class Balance Score,Text Richness Score,Data Quality Score,NLP Suitability Score,Final Score
+Kaggle (ISOT Mirror),44898,23481,21417,405.28228428883244,0,6251,Full News Articles,100.0,95.4,80.0,0.0,100.0,79.08
+LIAR,12791,Converted,Converted,18.040575404581347,0,22,Political Statements,60.0,70.0,40.0,89.0,60.0,61.35

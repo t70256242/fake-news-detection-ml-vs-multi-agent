@@ -4,6 +4,9 @@ from wordcloud import WordCloud
 
 import matplotlib.pyplot as plt
 
+from IPython.display import display
+from PIL import Image
+
 
 class WordCloudPlot:
 
@@ -52,4 +55,6 @@ class WordCloudPlot:
         plt.close()
 
         print(f"Saved {save_path}")
+
+        display(Image.open(save_path))
         

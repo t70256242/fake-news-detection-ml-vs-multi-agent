@@ -1,6 +1,8 @@
 
 from pathlib import Path
 import matplotlib.pyplot as plt
+from IPython.display import display
+from PIL import Image
 
 
 class DatasetPlots:
@@ -29,6 +31,8 @@ class DatasetPlots:
 
         plt.close()
 
+        display(Image.open(save_path))
+
     @staticmethod
     def article_length_distribution(df, dataset_name, save_path):
 
@@ -53,6 +57,8 @@ class DatasetPlots:
 
         plt.close()
 
+        display(Image.open(save_path))
+
     @staticmethod
     def comparison_bar(df, x, y, title, save_path):
 
@@ -72,3 +78,5 @@ class DatasetPlots:
         print(f"Saved: {save_path.resolve()}")
 
         plt.close()
+
+        display(Image.open(save_path))
