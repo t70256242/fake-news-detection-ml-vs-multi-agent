@@ -41,3 +41,7 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Generated artefacts (regenerate with notebooks 04-05)
+reports/feature_engineering/features/
+reports/single_model/models/
